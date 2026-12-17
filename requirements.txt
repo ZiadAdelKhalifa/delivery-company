@@ -1,0 +1,5 @@
+pydantic-ai
+streamlit
+httpx
+python-dotenv
+pydantic
